@@ -3,6 +3,8 @@ trigger:
 
 pool:
   name: Default
+  demands:
+    - agent.name -equals myagent
 
 steps:
 - script: node -v
@@ -13,4 +15,3 @@ steps:
 
 - script: npm test
   displayName: Run tests
-
