@@ -1,0 +1,14 @@
+trigger:
+- main
+
+pool: myagent
+
+steps:
+- script: node -v
+  displayName: Check Node.js
+
+- script: npm install
+  displayName: Install dependencies
+
+- script: npm test
+  displayName: Run tests
