@@ -1,10 +1,7 @@
 trigger:
 - main
 
-pool:
-  name: Default
-  demands:
-    - agent.name -equals myagent
+pool: myagent
 
 steps:
 - script: node -v
